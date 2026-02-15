@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ibrahima Traoré/Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+
+<header class="bg-white shadow-md fixed w-full z-50">
+  <nav class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="font-bold text-xl text-blue-600">My PORTFOLIO</h1>
+    <ul class="hidden md:flex gap-6 font-medium">
+      <li><a href="#about" class="hover:text-blue-600">À propos</a></li>
+      <li><a href="#skills" class="hover:text-blue-600">Compétences</a></li>
+      <li><a href="#projects" class="hover:text-blue-600">Projets</a></li>
+      <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<section class="h-screen flex flex-col items-center justify-center text-center relative overflow-hidden pt-20">
+  <img src="images/MaPhoto.jpeg" class="absolute inset-0 w-full h-full object-cover -z-10">
+  <div class="absolute inset-0 bg-black/60 -z-10"></div>
+
+  <div class="relative text-white px-4 flex flex-col items-center gap-6">
+    <h2 class="text-4xl md:text-5xl font-bold">
+      Salut, je suis <span class="text-blue-400">Ibrahima Traoré</span>
+    </h2>
+    <p class="text-xl">
+      Étudiant en L2 Génie Informatique à UNIPRO
+    </p>
+    <a href="#contact"
+       class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+      Me contacter
+    </a>
+  </div>
+</section>
+
+
+<section id="about" class="max-w-5xl mx-auto py-20 px-6">
+  <h2 class="text-3xl font-bold text-center mb-10">À propos de moi</h2>
+
+  <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+    <img src="images/MaPhoto.jpeg" alt="Ibrahima Traoré" class="w-48 h-48 rounded-full object-cover shadow-lg">
+    <div class="text-center md:text-left space-y-4">
+      <p class="text-lg text-gray-700">
+        Bonjour ! Je m'appelle <span class="font-bold text-blue-600">Ibrahima Traoré</span>, étudiant en deuxième année de Génie Informatique à UNIPRO,Originnaire du Mali.
+      </p>
+      <p class="text-lg text-gray-700">
+        Passionné par le développement web, je crée des interfaces modernes et responsives. J'aime bien  explorer les technologies frontend comme <span class="font-semibold text-blue-500">React</span>, <span class="font-semibold text-blue-400">Tailwind CSS</span>, et améliorer constamment mes compétences.
+      </p>
+      <p class="text-lg text-gray-700">
+        Mon objectif : transformer des idées en réalité, tout en apprenant et en relevant de nouveaux défis à chaque projet. Le meilleur est à venir!!!
+      </p>
+
+      <div class="flex flex-wrap gap-3 justify-center md:justify-start mt-4">
+        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Frontend</span>
+        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">React</span>
+        <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Tailwind CSS</span>
+        <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-medium">JavaScript</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="skills" class="bg-white py-20">
+  <h2 class="text-3xl font-bold text-center mb-12">Compétences</h2>
+  <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div class="p-6 shadow-lg rounded-xl flex flex-col items-center gap-2 hover:scale-105 transition-transform">
+      <img src="images/html.png" alt="HTML" class="w-12 h-12">
+      <span class="font-medium">HTML</span>
+    </div>
+    <div class="p-6 shadow-lg rounded-xl flex flex-col items-center gap-2 hover:scale-105 transition-transform">
+      <img src="images/CSS.png" alt="CSS" class="w-12 h-12">
+      <span class="font-medium">CSS</span>
+    </div>
+    <div class="p-6 shadow-lg rounded-xl flex flex-col items-center gap-2 hover:scale-105 transition-transform">
+      <img src="images/tailwind.png" alt="Tailwind" class="w-12 h-12">
+      <span class="font-medium">Tailwind</span>
+    </div>
+    <div class="p-6 shadow-lg rounded-xl flex flex-col items-center gap-2 hover:scale-105 transition-transform">
+      <img src="images/js.png" alt="JavaScript" class="w-12 h-12">
+      <span class="font-medium">JavaScript</span>
+    </div>
+    <div class="p-6 shadow-lg rounded-xl flex flex-col items-center gap-2 hover:scale-105 transition-transform">
+      <img src="images/git.png" alt="Git" class="w-12 h-12">
+      <span class="font-medium">Git</span>
+    </div>
+    <div class="p-6 shadow-lg rounded-xl flex flex-col items-center gap-2 hover:scale-105 transition-transform">
+      <img src="images/gitthub.png" alt="GitHub" class="w-12 h-12">
+      <span class="font-medium">GitHub</span>
+    </div>
+    <div class="p-6 shadow-lg rounded-xl flex flex-col items-center gap-2 hover:scale-105 transition-transform">
+      <img src="images/mysql.png" alt="MySQL" class="w-12 h-12">
+      <span class="font-medium">MySQL</span>
+    </div>
+    <div class="p-6 shadow-lg rounded-xl flex flex-col items-center gap-2 hover:scale-105 transition-transform">
+      <img src="images/react.png" alt="React" class="w-12 h-12">
+      <span class="font-medium">React</span>
+    </div>
+  </div>
+</section>
+
+
+<section id="projects" class="py-20 max-w-6xl mx-auto px-6">
+  <h2 class="text-3xl font-bold text-center mb-12">Projets</h2>
+  <div class="grid md:grid-cols-2 gap-10">
+
+   
+    <div class="bg-white shadow-lg rounded-xl p-6 hover:shadow-2xl transition">
+      <h3 class="text-xl font-bold mb-2">Site de tarification</h3>
+      <p class="text-gray-600 mb-4">
+        Création d'une interface de tarification responsive avec Tailwind CSS. Le site est moderne et optimisé pour mobile.
+      </p>
+      <a href="" target="_blank"
+         class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition inline-block">
+        Voir projet
+      </a>
+    </div>
+
+ 
+    <div class="bg-white shadow-lg rounded-xl p-6 hover:shadow-2xl transition">
+      <h3 class="text-xl font-bold mb-2">Mini application React</h3>
+      <p class="text-gray-600 mb-4">
+        Application simple utilisant les composants et les props en React pour gérer l’affichage dynamique.
+      </p>
+      <a href="" target="_blank"
+         class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition inline-block">
+        Voir projet
+      </a>
+    </div>
+
+
+    <div class="bg-white shadow-lg rounded-xl p-6 hover:shadow-2xl transition">
+      <h3 class="text-xl font-bold mb-2">Autre projet</h3>
+      <p class="text-gray-600 mb-4">
+        Description courte de ton projet ici. site de vente en ligne....
+      </p>
+      <a href="" target="_blank"
+         class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition inline-block">
+        Voir projet
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="contact" class="bg-blue-600 text-white py-20 text-center">
+  <h2 class="text-3xl font-bold mb-10">Contact</h2>
+
+  <div class="max-w-3xl mx-auto bg-white text-gray-800 rounded-2xl shadow-xl p-8">
+
+    <form class="space-y-6">
+
+      <div class="grid md:grid-cols-2 gap-6">
+      
+        <div class="text-left">
+          <label class="block mb-2 font-semibold">Nom</label>
+          <input type="text" placeholder="Votre nom"
+            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none">
+        </div>
+
+    
+        <div class="text-left">
+          <label class="block mb-2 font-semibold">Prénom</label>
+          <input type="text" placeholder="Votre prénom"
+            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none">
+        </div>
+      </div>
+
+
+      <div class="text-left">
+        <label class="block mb-2 font-semibold">Email</label>
+        <input type="email" placeholder="example@email.com"
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none">
+      </div>
+
+   
+      <div class="text-left">
+        <label class="block mb-2 font-semibold">Numéro</label>
+        <input type="tel" placeholder="+221 77 000 00 00"
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none">
+      </div>
+
+     
+      <div class="text-left">
+        <label class="block mb-2 font-semibold">Message</label>
+        <textarea rows="4" placeholder="Votre message..."
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+      </div>
+
+     
+      <button type="submit"
+        class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition w-full">
+        Envoyer le message
+      </button>
+
+    </form>
+
+  </div>
+
+  
+  <div class="mt-10 space-x-6 text-lg">
+    <a href="mailto:ibrahim20shmmurd@gmail.com" class="underline hover:text-blue-200">Email direct</a>
+    <a href="https://wa.me/221771579003" target="_blank" class="underline hover:text-blue-200">WhatsApp</a>
+    <a href="https://github.com/ibrahim20T" target="_blank" class="underline hover:text-blue-200">GitHub</a>
+  </div>
+
+</section>
+
